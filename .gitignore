@@ -16,14 +16,17 @@ htmlcov/
 .coverage.*
 coverage*.xml
 
-# csorchestrator workspace (checkouts, builds, installs, deploy archives)
-workspace/
+# csorchestrator workspace (checkouts, builds, installs, deploy archives): a folder, or a link to one (B14)
+/_csw
 
 # local C++ builds, the developer's own CMake presets
 build/
 out/
 .cache/
 CMakeUserPresets.json
+
+# Claude Code: the settings of the developer (and the temporary copies Claude Code writes of them)
+.claude/settings.local.json*
 
 # operating systems
 .DS_Store
